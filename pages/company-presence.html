@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -167,81 +167,26 @@
     <!-- Map & Hub Details -->
     <section>
       <div class="container">
-        <div class="map-visual-wrap" style="position: relative; width: 100%; min-height: 560px; border-radius: 16px; overflow: hidden; box-shadow: 0 15px 40px rgba(11, 19, 34, 0.08); border: 1px solid rgba(168, 130, 59, 0.25); background: #fdfbf7; margin-bottom: 4rem;">
-          <!-- High-End Luxury Light Vector World Map -->
-          <img src="../assets/images/world_map.jpg" alt="RV Global Shipping Routes & Maritime Trade Lanes" style="width: 100%; height: 100%; min-height: 560px; object-fit: cover; object-position: center; display: block;">
-
-          <!-- Interactive Node Pins with High Visibility Badges & Gold Pulses -->
-          <div class="presence-nodes-overlay">
-            <!-- Houston / USA -->
-            <div class="hub-pin" style="top: 45.5%; left: 23.5%;">
-              <div class="pin-marker">
-                <span class="pin-dot"></span>
-                <span class="pin-ring"></span>
-                <span class="pin-badge">HOUSTON</span>
-              </div>
-              <div class="hub-tooltip"><strong>Houston Hub (USA)</strong><br>Gulf Coast Crude &amp; Feedstock Trading</div>
-            </div>
-
-            <!-- Rotterdam / Europe -->
-            <div class="hub-pin" style="top: 35.8%; left: 45.4%;">
-              <div class="pin-marker">
-                <span class="pin-dot"></span>
-                <span class="pin-ring"></span>
-                <span class="pin-badge">ROTTERDAM</span>
-              </div>
-              <div class="hub-tooltip"><strong>Rotterdam (Europe)</strong><br>ARA Refining Intermediates &amp; Base Oils</div>
-            </div>
-
-            <!-- Lagos / West Africa -->
-            <div class="hub-pin" style="top: 55.5%; left: 45.8%;">
-              <div class="pin-marker">
-                <span class="pin-dot"></span>
-                <span class="pin-ring"></span>
-                <span class="pin-badge">LAGOS</span>
-              </div>
-              <div class="hub-tooltip"><strong>Lagos Hub (West Africa)</strong><br>Sub-Saharan Distribution &amp; Bunkering</div>
-            </div>
-
-            <!-- Dubai / UAE -->
-            <div class="hub-pin" style="top: 47%; left: 57.2%;">
-              <div class="pin-marker">
-                <span class="pin-dot"></span>
-                <span class="pin-ring"></span>
-                <span class="pin-badge">DUBAI</span>
-              </div>
-              <div class="hub-tooltip"><strong>Dubai Hub (UAE)</strong><br>Middle East Trading HQ &amp; Storage Tankage</div>
-            </div>
-
-            <!-- Mumbai / India -->
-            <div class="hub-pin" style="top: 50.8%; left: 61%;">
-              <div class="pin-marker">
-                <span class="pin-dot"></span>
-                <span class="pin-ring"></span>
-                <span class="pin-badge">MUMBAI</span>
-              </div>
-              <div class="hub-tooltip"><strong>Mumbai / Nhava Sheva</strong><br>South Asia Lubricant Blending &amp; Distribution</div>
-            </div>
-
-            <!-- Singapore -->
-            <div class="hub-pin" style="top: 56.5%; left: 68%;">
-              <div class="pin-marker">
-                <span class="pin-dot"></span>
-                <span class="pin-ring"></span>
-                <span class="pin-badge">SINGAPORE</span>
-              </div>
-              <div class="hub-tooltip"><strong>Singapore Hub</strong><br>Asia-Pacific Marine Bunkering &amp; Clean Products</div>
-            </div>
+        <div class="map-visual-wrap" style="margin-bottom: 4rem;">
+          <div class="map-header-bar">
+            <h3 class="map-header-title">Global Network</h3>
+            <div class="map-header-subtitle">Central Hub: India</div>
+            <div class="map-header-rule"></div>
           </div>
 
-          <!-- Elegant Light Glass & Gold-Trimmed Information Console -->
+          <div class="map-stage" aria-label="Interactive Global Office Network Map">
+            <svg class="presence-map-svg" role="img" aria-label="World map showing RV Global offices in London, Dubai, Johannesburg, Mumbai, Bangalore, and Wellington"></svg>
+            <div class="presence-nodes-overlay"></div>
+          </div>
+
+          <!-- Docked Glass & Gold-Trimmed Information Console -->
           <div class="map-info-console">
             <div class="console-tags">
-              <div class="console-item"><strong class="gold-label"><i class="fa-solid fa-anchor"></i> Major Terminals:</strong> Singapore, Fujairah, Rotterdam, Houston</div>
-              <div class="console-item"><strong class="gold-label"><i class="fa-solid fa-industry"></i> Blending Units:</strong> API Continuous Automated Blending Facilities</div>
+              <div class="console-item"><strong class="gold-label"><i class="fa-solid fa-location-dot"></i> Global Offices:</strong> London, Dubai, Johannesburg, Mumbai, Bangalore, Wellington</div>
+              <div class="console-item"><strong class="gold-label"><i class="fa-solid fa-globe"></i> Regional Footprint:</strong> India, UAE, United Kingdom, New Zealand &amp; South Africa</div>
             </div>
             <a href="../index.html#contact-rfq" class="console-btn">
-              <span>Request Terminal Allocation</span>
+              <span>Connect With Regional Desk</span>
               <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
@@ -469,6 +414,7 @@
     </div>
   </footer>
 
+  <script src="../js/presence-map.js?v=1.1"></script>
   <script src="../js/main.js?v=2.1"></script>
 </body>
 </html>
